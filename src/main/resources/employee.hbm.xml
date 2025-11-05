@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+    <class name="org.example.Employee" table="employee">
+        <id name="emp_id" column="id">
+            <generator class="sequence">
+                <param name="sequence_name">emp_seq</param>
+            </generator>
+        </id>
+        <property name="emp_name" column="name"/>
+        <property name="email" column="email"/>
+        <property name="password" column="password"/>
+
+    </class>
+</hibernate-mapping>
